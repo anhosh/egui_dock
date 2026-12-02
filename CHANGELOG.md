@@ -1,10 +1,16 @@
 # egui_dock changelog
 
-## egui_dock 0.20.0 - 2026/11/20
+## egui_dock 0.23.0 - 2026/12/02
 
 ### Breaking changes
 
-- Upgraded to egui 0.27. ([#354](https://github.com/anhosh/egui_dock/pull/354))
+- Upgraded to egui 0.38.
+
+## egui_dock 0.22.0 - 2026/11/20
+
+### Breaking changes
+
+- Upgraded to egui 0.37. ([#354](https://github.com/anhosh/egui_dock/pull/354))
 
 ### Added
 
